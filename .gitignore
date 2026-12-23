@@ -1,0 +1,7 @@
+.vercel
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+.DS_Store
